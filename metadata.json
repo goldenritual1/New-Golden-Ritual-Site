@@ -1,0 +1,6 @@
+{
+  "name": "Sleek — Clean Skincare & Luminous Beauty",
+  "description": "Modern direct-to-consumer skincare and effortless beauty storefront featuring clinical formulas, interactive routine matching, and curated sets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
